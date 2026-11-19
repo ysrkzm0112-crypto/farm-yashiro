@@ -21,6 +21,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://farmyashiro.com/partners/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://farmyashiro.com/qa/</loc>
     <lastmod>2026-07-22</lastmod>
     <priority>0.6</priority>
