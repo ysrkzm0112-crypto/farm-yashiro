@@ -119,6 +119,16 @@
 
   /* 文節で折り返す（2026-10-29） */
   body{word-break:keep-all;overflow-wrap:break-word;}
+  /* ヘッダーのメニュー（8項目）が1行に収まるように（2026-11-19）
+     〜1179px：横並びをやめて「三本線」のメニューに／1180〜1439px：字と間隔を少し詰める／1440px〜：そのまま */
+  [data-hdr-nav]>*{white-space:nowrap;}
+  @media (min-width:769px) and (max-width:1179px){
+    [data-hdr-nav]{display:none!important;}
+    [data-hdr-burger]{display:flex!important;position:fixed!important;top:18px;right:40px;z-index:100040;box-shadow:0 4px 14px -2px rgba(50,40,91,.45);}
+    [data-hdr-store]{margin-right:52px;}
+  }
+  @media (min-width:1180px) and (max-width:1279px){ [data-hdr-nav]{font-size:13px!important;gap:16px!important;} }
+  @media (min-width:1280px) and (max-width:1439px){ [data-hdr-nav]{font-size:14px!important;gap:20px!important;} }
 </style>
 </helmet>
 <section style="background:#F9F9F9;font-family:'Zen Kaku Gothic New',sans-serif;">
@@ -129,8 +139,8 @@
 
       <div style="position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between;padding:18px 40px;border-bottom:1px solid #E7E4F0;">
         <a href="/" style="display:flex;align-items:center;text-decoration:none;"><img src="../../assets/logo.png" alt="FARM YASHIRO" style="height:34px;"></a>
-        <div style="display:flex;gap:26px;font-size:14px;font-weight:700;">
-          <a href="/" style="color:#33402F;text-decoration:none;">TOP</a><a href="/#steps" style="color:#33402F;text-decoration:none;">こだわり</a><a href="/about-farm/" style="color:#33402F;text-decoration:none;">農園について</a><a href="/simulation/" style="color:#33402F;text-decoration:none;">見積もり<wbr>シミュレーション</a><a href="/qa/" style="color:#33402F;text-decoration:none;">Q&amp;A</a><a href="/recruit/" style="color:#33402F;text-decoration:none;">採用情報</a>
+        <div data-hdr-nav style="display:flex;gap:26px;font-size:14px;font-weight:700;">
+          <a href="/" style="color:#33402F;text-decoration:none;">TOP</a><a href="/#steps" style="color:#33402F;text-decoration:none;">こだわり</a><a href="/about-farm/" style="color:#33402F;text-decoration:none;">農園について</a><a href="/simulation/" style="color:#33402F;text-decoration:none;">見積もり<wbr>シミュレーション</a><a href="/partners/" style="color:#33402F;text-decoration:none;">使っている<wbr>お店</a><a href="/qa/" style="color:#33402F;text-decoration:none;">Q&amp;A</a><a href="/recruit/" style="color:#33402F;text-decoration:none;">採用情報</a>
         </div>
         <input type="checkbox" id="fyMenu" style="display:none;">
         <div style="display:flex;align-items:center;gap:10px;">
@@ -143,6 +153,7 @@
           <a href="/#steps" style="color:#fff;font-size:22px;font-weight:700;padding:12px 24px;text-decoration:none;">こだわり</a>
           <a href="/about-farm/" style="color:#fff;font-size:22px;font-weight:700;padding:12px 24px;text-decoration:none;">農園について</a>
           <a href="/simulation/" style="color:#fff;font-size:22px;font-weight:700;padding:12px 24px;text-decoration:none;">見積もり<wbr>シミュレーション</a>
+          <a href="/partners/" style="color:#fff;font-size:22px;font-weight:700;padding:12px 24px;text-decoration:none;">使っている<wbr>お店</a>
           <a href="/qa/" style="color:#fff;font-size:22px;font-weight:700;padding:12px 24px;text-decoration:none;">Q&amp;A</a>
           <a href="/recruit/" style="color:#fff;font-size:22px;font-weight:700;padding:12px 24px;text-decoration:none;">採用情報</a>
           <a href="https://farmyashiro.base.shop/" target="_blank" rel="noopener" style="margin-top:16px;background:#F7E034;color:#32285B;padding:14px 38px;border-radius:999px;font-size:15px;font-weight:700;text-decoration:none;">オンラインストア</a>
