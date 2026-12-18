@@ -150,6 +150,10 @@
     [data-award-main]>div:first-child{width:150px!important;height:150px!important;top:-74px!important;right:-52px!important;}
     [data-award-main]>div:last-child{min-width:0;width:100%;overflow-wrap:anywhere;}
   }
+  /* 冒頭の紹介文（トップから移設・2026-12-18） */
+  [data-af-intro]{word-break:keep-all;overflow-wrap:anywhere;font-size:clamp(16px,calc((100vw - 120px) / 50),22px);font-weight:700;line-height:1.9;color:#33402F;letter-spacing:.04em;margin:0 0 72px;}
+  [data-af-intro] span{display:block;}
+  @media (max-width:768px){ [data-af-intro]{font-size:17px;margin-bottom:48px;} }
 </style>
 </helmet>
 <section data-fy-root="" style="background:#F9F9F9;font-family:'Zen Kaku Gothic New',sans-serif;">
@@ -201,6 +205,7 @@
       </div>
 
       <div style="position:relative;z-index:1;padding:72px 56px 8px;">
+        <p data-af-intro><span>FARM&nbsp;YASHIROは<wbr>千葉県<wbr>香取市で<wbr>80年続く、<wbr>さつまいも<wbr>認定農家です。</span><span>専用の<wbr>貯蔵庫で<wbr>温度と<wbr>湿度を<wbr>24時間<wbr>管理し、<wbr>甘みが<wbr>増すまで<wbr>熟成させてから<wbr>出荷しています。</span></p>
         <h2 style="font-size:38px;font-weight:900;line-height:1.35;margin:0 0 36px;">数々の<wbr>品評会で、<span style="background:#F7E034;padding:2px 12px;border-radius:40px;">高く評価</span>されました。</h2>
         <figure data-af-award-photo><img src="../assets/photos/award-ceremony-web.jpg" alt="さつまいも博 ファーマーズ・オブ・ザ・イヤー2025-2026 授賞式" width="2000" height="1333" decoding="async"></figure>
         <div data-award-main style="background:#32285B;border-radius:24px;padding:30px 34px;display:flex;align-items:center;gap:30px;overflow:hidden;position:relative;box-shadow:0 20px 44px -30px rgba(50,40,91,.55);">
