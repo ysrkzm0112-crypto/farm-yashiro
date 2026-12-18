@@ -270,6 +270,17 @@
   }
   @media (min-width:1180px) and (max-width:1279px){ [data-hdr-nav]{font-size:13px!important;gap:16px!important;} }
   @media (min-width:1280px) and (max-width:1439px){ [data-hdr-nav]{font-size:14px!important;gap:20px!important;} }
+  /* 受賞カード（紫）：スマホはメダルと文章を縦に積む（2026-12-18） */
+  @media (max-width:768px){
+    [data-award-main]{flex-direction:column!important;align-items:flex-start!important;gap:18px!important;padding:26px 22px 28px!important;}
+    [data-award-main]>img{width:84px!important;}
+    [data-award-main]>div:first-child{width:150px!important;height:150px!important;top:-74px!important;right:-52px!important;}
+    [data-award-main]>div:last-child{min-width:0;width:100%;overflow-wrap:anywhere;}
+  }
+  /* 品種カードのメダル：スマホは写真の中に収めて本文に被らせない（2026-12-18） */
+  @media (max-width:768px){
+    [data-vstamp-img]{width:80px!important;top:-12px!important;right:14px!important;transform:translateY(-100%);}
+  }
 </style>
 </helmet>
 <section data-fy-root style="background:#F9F9F9;font-family:'Zen Kaku Gothic New',sans-serif;">
@@ -434,7 +445,7 @@
 
       <div class="sec" style="background:transparent;">
         <h2 style="font-size:40px;font-weight:900;line-height:1.35;margin:0 0 16px;">プロの<wbr>審査員からも<span>高く評価</span></h2>
-        <div style="background:#32285B;border-radius:24px;padding:30px 34px;display:flex;align-items:center;gap:30px;overflow:hidden;position:relative;box-shadow:0 20px 44px -30px rgba(50,40,91,.55);margin-top:44px;">
+        <div data-award-main style="background:#32285B;border-radius:24px;padding:30px 34px;display:flex;align-items:center;gap:30px;overflow:hidden;position:relative;box-shadow:0 20px 44px -30px rgba(50,40,91,.55);margin-top:44px;">
           <div style="position:absolute;top:-90px;right:-60px;width:200px;height:200px;background:rgba(247,224,52,.22);border-radius:60% 40% 40% 60%/55% 45% 55% 45%;"></div>
           <img src="assets/awards/farmers-of-year-trans.png" alt="FARMERS OF THE YEAR" style="width:100px;height:auto;flex-shrink:0;position:relative;z-index:1;filter:drop-shadow(0 10px 22px rgba(0,0,0,.35));">
           <div style="position:relative;z-index:1;color:#fff;">
